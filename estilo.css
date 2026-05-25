@@ -1,0 +1,160 @@
+body{
+    font-family: 'Poppins', sans-serif;
+}
+span{
+    color: #2F86D6;
+}
+#divtab{
+    text-align: center;
+    position: relative;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #f6f6f6;
+}
+button{
+    border: none;
+    background-color:transparent;
+    text-decoration:dashed;
+}
+button:hover{
+    background-color: brown;
+}
+.but1{
+    border: none;
+    background-color: #2F86D6;
+    padding: 10px;
+    color: white;
+}
+table{
+    border-spacing: 10px;
+    border-collapse: separate;
+    padding: 10px;
+    margin: auto;
+    box-shadow: 0px 0px 20px #2F86D6;
+    width: 900px;
+}
+th, td{
+    padding: 15px;
+}
+.tab{
+    width: 80px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.divt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.logoarea{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 250px;
+}
+.divbut{
+    display: flex;
+    gap: 10px;
+    padding-right: 300px;
+}
+.imglogo{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    padding-left: 100px;
+}
+.div2{
+    background-color: #2F86D6;
+    display: flex;
+    color: white;
+    align-items: center;
+    padding-left: 350px;
+    padding-right: 200px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.foto-grande{
+    width: 400px;
+    height: autopx;
+    object-fit: cover;
+    padding-left: 20px;
+}
+#div3{
+    background-color: #233032;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 300px;
+    padding-right: 300px;
+}
+.divtxt{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: medium;
+    padding-top: 30px;
+}
+#div4{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-bottom: 50px;
+}
+.item{
+    text-align: center;
+}
+.tipos{
+    width: 100px;
+    height: auto;
+    object-fit: cover;
+}
+.div5{
+    text-align: center;
+    padding-bottom: 30px;
+}
+.div6{
+    background-color: #2F86D6;
+    text-align: left;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.button{
+    text-align: center;
+}
+.but2{
+    background-color: black;
+    border: none;
+    color:white;
+    padding:10px;
+}
+#div7{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 450px;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+#div8{
+    text-align: center;
+    padding-bottom: 30px;
+}
+.divf{
+    text-align: center;
+    background-color: #f6f6f6;
+    padding: 20px;
+}
